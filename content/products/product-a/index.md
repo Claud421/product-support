@@ -2,7 +2,7 @@
 
 ## Product
 
-![1](C:\Users\asus\Desktop\product-support\static\images\product-a\1.jpg)
+![1](product-support\static\images\product-a\1.jpg)
 
 ![2](C:\Users\asus\Desktop\product-support\static\images\product-a\2.jpg)
 
