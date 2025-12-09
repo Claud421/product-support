@@ -1,0 +1,4 @@
+baseURL = 'https://Claud421.github.io/product-support/'  # 后续更改为自定义域名
+languageCode = 'en-us'
+title = 'Product Support Center'
+theme = ''
